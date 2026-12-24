@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us · Challak-art</title>
+  <meta name="description" content="Contact Challak-art. Prashantha M and Thimmaraju M, advised by Professor Vishal Singh, IISc.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Noto+Sans+Kannada:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=art3">
+  <style>
+    body.yard { background: #f2d392; }
+    body.yard .site-nav { background: #5a9aaa; border-bottom: 0; color: #fff8ee; }
+    body.yard .brand-en,
+    body.yard .cart-btn { color: #fff8ee; }
+    body.yard .cart-btn { border-color: #fff8ee; }
+    body.yard .site-foot { background: #3d7d8a; color: #f3ead6; }
+  </style>
+</head>
+<body class="yard" data-page="shop">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-en">Challak-<span class="wordmark-art">art</span></span>
+        <span class="brand-kn" lang="kn">ಚಳ್ಳಕೆರೆ</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Challak-art">
+      <a href="contact.html" class="is-current" aria-current="page">Contact Us</a>
+    </nav>
+    <button class="menu-toggle" type="button" data-menu aria-label="Menu">☰</button>
+    <div class="nav-actions">
+      <button class="cart-btn" type="button" data-open-cart>
+        Cart <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shop-main">
+    <header class="shop-head">
+      <p class="kicker">Challakere</p>
+      <h1 class="shop-title">Contact Us</h1>
+    </header>
+    <div class="profiles">
+      <article class="profile">
+        <div class="profile-frame">
+          <img src="assets/ProfileA.png" alt="" width="200" height="248" onerror="this.onerror=null;this.src='assets/profile-placeholder.svg'">
+        </div>
+        <h2>Prashantha M</h2>
+        <div class="profile-links">
+          <a href="mailto:prashanthdc@gmail.com" aria-label="Email Prashantha M" title="prashanthdc@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M4 7l8 6 8-6"/></svg>
+          </a>
+          <a href="tel:+917353226389" aria-label="Call Prashantha M" title="7353226389">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h3l1.5 4-2 1.5a12 12 0 0 0 5 5L17 12l4 1.5V17a2 2 0 0 1-2 2A15 15 0 0 1 5 5a2 2 0 0 1 2-2z"/></svg>
+          </a>
+        </div>
+      </article>
+      <article class="profile">
+        <div class="profile-frame">
+          <img src="assets/profile-placeholder.svg" alt="" width="200" height="248">
+        </div>
+        <h2>Thimmaraju M</h2>
+        <div class="profile-links">
+          <a href="mailto:thimmarajhombale@gmail.com" aria-label="Email Thimmaraju M" title="thimmarajhombale@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M4 7l8 6 8-6"/></svg>
+          </a>
+          <a href="tel:+919845275631" aria-label="Call Thimmaraju M" title="9845275631">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h3l1.5 4-2 1.5a12 12 0 0 0 5 5L17 12l4 1.5V17a2 2 0 0 1-2 2A15 15 0 0 1 5 5a2 2 0 0 1 2-2z"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <section class="advisor" aria-labelledby="advisor-heading">
+      <h2 class="advisor-label" id="advisor-heading">Advised by</h2>
+      <article class="profile advisor-card">
+        <div class="profile-frame">
+          <img src="assets/Prof-Vishal-Singh.png" alt="Professor Vishal Singh" width="200" height="248">
+        </div>
+        <div>
+          <h3>Professor Vishal Singh</h3>
+          <p class="advisor-role">Chair, Department of Design and Manufacturing</p>
+          <p class="advisor-org">Indian Institute of Science (IISc), Bengaluru</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-foot slim">
+    <div class="wrap">
+      <p>Challak-<span class="wordmark-art">art</span></p>
+    </div>
+  </footer>
+
+  <div class="drawer-bg"></div>
+  <aside class="drawer" aria-label="Cart">
+    <div class="drawer-head">
+      <h3>Cart</h3>
+      <button class="btn-ghost" type="button" data-close-cart>Close</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="drawer-foot">
+      <p>Total <strong data-cart-total>₹0</strong></p>
+      <button class="btn" type="button" data-checkout>Pay</button>
+    </div>
+  </aside>
+  <div class="overlay" id="qr-overlay">
+    <div class="qr-box">
+      <h3>Payment</h3>
+      <div data-qr-mount></div>
+      <p data-qr-note></p>
+      <button class="btn" type="button" data-close-qr>Close</button>
+    </div>
+  </div>
+  <div class="toast" role="status"></div>
+  <script src="js/common.js?v=art1"></script>
+</body>
+</html>
