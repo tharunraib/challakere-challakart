@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Challak-art</title>
+  <meta name="description" content="Challak-art. Kambli, ghee, and bamboo baskets from Challakere.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Noto+Sans+Kannada:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=art4">
+  <style>
+    body.yard { background: #f2d392; }
+    body.yard .site-nav { background: #5a9aaa; border-bottom: 0; color: #fff8ee; }
+    body.yard .brand-en,
+    body.yard .cart-btn { color: #fff8ee; }
+    body.yard .cart-btn { border-color: #fff8ee; }
+    body.yard .site-foot { background: #3d7d8a; color: #f3ead6; }
+  </style>
+</head>
+<body class="yard" data-page="shop">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-en">Challak-<span class="wordmark-art">art</span></span>
+        <span class="brand-kn" lang="kn">ಚಳ್ಳಕೆರೆ</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Challak-art">
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <button class="menu-toggle" type="button" data-menu aria-label="Menu">☰</button>
+    <div class="nav-actions">
+      <button class="cart-btn" type="button" data-open-cart>
+        Cart <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shop-main">
+    <header class="shop-head">
+      <p class="kicker">Challakere shelf</p>
+      <h1 class="shop-title">Challak-<span class="wordmark-art">art</span></h1>
+      <p class="shop-kn" lang="kn">ಚಳ್ಳಕೆರೆ</p>
+      <p class="shop-pun">What Challakere still carts around</p>
+    </header>
+    <div class="shop-grid" data-products></div>
+  </main>
+
+  <footer class="site-foot slim">
+    <div class="wrap">
+      <p>Challak-<span class="wordmark-art">art</span></p>
+      <p class="foot-contact">For further queries and enquiries, contact us at <a href="mailto:challakart@gmail.com">challakart@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <div class="overlay" id="product-overlay">
+    <article class="detail" role="dialog" aria-modal="true" aria-label="Product">
+      <button class="detail-close" type="button" data-close-product aria-label="Close">✕</button>
+      <div class="viewer">
+        <div class="viewer-stage" data-stage>
+          <img data-viewer-img alt="">
+        </div>
+        <div class="viewer-tools">
+          <button type="button" data-zoom-out>−</button>
+          <button type="button" data-zoom-in>+</button>
+          <button type="button" data-rot-left>↺</button>
+          <button type="button" data-rot-right>↻</button>
+          <button type="button" data-reset-view>Reset</button>
+        </div>
+        <div class="viewer-views" data-views hidden></div>
+        <button class="buy-bubble" type="button" data-buy>buy</button>
+      </div>
+      <div class="detail-copy">
+        <p class="kicker" data-detail-kicker></p>
+        <p class="stall-kn" lang="kn" data-detail-kn></p>
+        <h2 data-detail-name></h2>
+        <p class="stall-blurb" data-detail-blurb></p>
+        <ul class="stall-facts" data-detail-facts></ul>
+        <div class="detail-story" data-detail-story></div>
+        <div class="price-options" data-detail-options hidden></div>
+        <div class="price-lg" data-detail-price></div>
+        <div class="detail-actions">
+          <button class="btn btn-add" type="button" data-add-cart>Add to cart</button>
+          <button class="btn btn-ghost" type="button" data-buy>Buy</button>
+        </div>
+        <div class="reviews" hidden>
+          <p class="kicker">Reviews</p>
+          <div data-reviews></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="drawer-bg"></div>
+  <aside class="drawer" aria-label="Cart">
+    <div class="drawer-head">
+      <h3>Cart</h3>
+      <button class="btn-ghost" type="button" data-close-cart>Close</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="drawer-foot">
+      <p>Total <strong data-cart-total>₹0</strong></p>
+      <button class="btn" type="button" data-checkout>Pay</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="qr-overlay">
+    <div class="qr-box">
+      <h3>Payment</h3>
+      <div data-qr-mount></div>
+      <p data-qr-note></p>
+      <button class="btn" type="button" data-close-qr>Close</button>
+    </div>
+  </div>
+  <div class="toast" role="status"></div>
+  <script src="js/common.js?v=pay1"></script>
+  <script src="js/bazaar.js?v=art4"></script>
+</body>
+</html>
